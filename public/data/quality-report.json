@@ -1,18 +1,18 @@
 {
   "pipelineVersion": "4.0.0",
   "metrics": {
-    "sourceMedicineRows": 229919,
-    "exactDuplicateMedicineRowsRemoved": 187129,
-    "productsWithMultipleSourceRows": 2405,
-    "productsWithSourceConflicts": 2405,
-    "products": 40385,
-    "productsWithRegistration": 32895,
+    "sourceMedicineRows": 230005,
+    "exactDuplicateMedicineRowsRemoved": 187212,
+    "productsWithMultipleSourceRows": 2396,
+    "productsWithSourceConflicts": 2396,
+    "products": 40397,
+    "productsWithRegistration": 32907,
     "productsWithoutRegistration": 7490,
     "productsWithMalformedRegistrationLength": 24,
     "productsWithoutCompany": 0,
     "productsWithoutActiveIngredient": 10870,
-    "productsWithLeaflet": 8873,
-    "productsWithLeafletHistory": 15290,
+    "productsWithLeaflet": 8877,
+    "productsWithLeafletHistory": 15294,
     "productsWithCmed": 9080,
     "productsWithInspectionOccurrence": 525,
     "commercialPresentations13": 26633,
@@ -56,32 +56,32 @@
       },
       "verifiedLinks": {
         "bula_produto.NUMERO_REGISTRO_PRODUTO -> medicamentos.NUMERO_REGISTRO_PRODUTO": {
-          "nonEmpty": 8875,
-          "matchingValues": 8873
+          "nonEmpty": 8879,
+          "matchingValues": 8877
         },
         "bula_produto.NUMERO_PROCESSO -> medicamentos.NUMERO_PROCESSO": {
-          "nonEmpty": 8876,
-          "matchingValues": 8873
+          "nonEmpty": 8880,
+          "matchingValues": 8877
         },
         "bula_documento.NUMERO_PROCESSO -> medicamentos.NUMERO_PROCESSO": {
-          "nonEmpty": 86714,
-          "matchingValues": 86650
+          "nonEmpty": 86756,
+          "matchingValues": 86692
         },
         "bula_produto.ID_DOCUMENTO_ATUAL -> bula_documento.ID_DOCUMENTO": {
-          "nonEmpty": 8876,
-          "matchingValues": 8876
+          "nonEmpty": 8880,
+          "matchingValues": 8880
         },
         "bula_produto.NUMERO_EXPEDIENTE_ATUAL -> bula_documento.NUMERO_EXPEDIENTE": {
-          "nonEmpty": 8876,
-          "matchingValues": 8876
+          "nonEmpty": 8880,
+          "matchingValues": 8880
         },
         "bula_produto.NUMERO_TRANSACAO_ATUAL -> bula_documento.NUMERO_TRANSACAO": {
-          "nonEmpty": 8876,
-          "matchingValues": 8876
+          "nonEmpty": 8880,
+          "matchingValues": 8880
         },
         "bula_produto.DATA_ULTIMA_ATUALIZACAO_BULARIO -> bula_documento.DATA_ATUALIZACAO_BULARIO": {
-          "nonEmpty": 8876,
-          "matchingValues": 8876
+          "nonEmpty": 8880,
+          "matchingValues": 8880
         }
       }
     },
