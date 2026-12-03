@@ -199,10 +199,45 @@ h1{font-weight:750}h2{font-weight:720}h3{font-weight:700}
 .official-source-button>span{display:flex;flex-direction:column;gap:2px}.official-source-button strong{font-size:10px;color:var(--navy)}.official-source-button small{font-size:8px;color:var(--muted)}.official-source-button>svg:last-child{margin-left:3px;flex:0 0 auto}
 @media(max-width:600px){.official-source-button{width:100%;justify-content:flex-start}.official-source-button>svg:last-child{margin-left:auto}}
 
-/* Header — assinatura horizontal da marca */
-.site-header .brand > .brand-logo-lockup{display:inline-flex;flex-direction:row;align-items:center;gap:5px;min-height:0;white-space:nowrap}
-.site-header .brand-logo-lockup .brand-symbol{width:46px!important;height:46px!important;flex:0 0 46px}
-.site-header .brand-wordmark{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.04;letter-spacing:-.035em}
-.site-header .brand-wordmark strong,.site-header .brand-wordmark>span{font-size:15px}
-@media(max-width:900px){.site-header .brand-logo-lockup .brand-symbol{width:40px!important;height:40px!important;flex-basis:40px}}
-@media(max-width:600px){.site-header .brand > .brand-logo-lockup{gap:4px}.site-header .brand-logo-lockup .brand-symbol{width:34px!important;height:34px!important;flex-basis:34px}.site-header .brand-wordmark strong,.site-header .brand-wordmark>span{font-size:13px}}
+
+/* Header — símbolo à esquerda, nome à direita, em todos os tamanhos. */
+.site-header .brand > .brand-logo-lockup {
+  display: inline-grid !important;
+  grid-template-columns: 46px max-content;
+  grid-template-rows: auto;
+  align-items: center;
+  justify-items: start;
+  column-gap: 3px;
+  min-height: 0;
+  white-space: nowrap;
+}
+.site-header .brand > .brand-logo-lockup > .brand-symbol {
+  grid-column: 1;
+  grid-row: 1;
+  width: 46px !important;
+  height: 46px !important;
+  display: block;
+}
+.site-header .brand > .brand-logo-lockup > .brand-wordmark {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  line-height: 1.05;
+  gap: 0;
+  text-align: left;
+}
+.site-header .brand-wordmark strong,
+.site-header .brand-wordmark > span { font-size: 15px; }
+@media (max-width: 900px) {
+  .site-header .brand > .brand-logo-lockup { grid-template-columns: 40px max-content; }
+  .site-header .brand > .brand-logo-lockup > .brand-symbol { width: 40px !important; height: 40px !important; }
+}
+@media (max-width: 600px) {
+  .site-header .brand > .brand-logo-lockup { grid-template-columns: 34px max-content; column-gap: 3px; }
+  .site-header .brand > .brand-logo-lockup > .brand-symbol { width: 34px !important; height: 34px !important; }
+  .site-header .brand-wordmark strong,
+  .site-header .brand-wordmark > span { font-size: 13px; }
+}
