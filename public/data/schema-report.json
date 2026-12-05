@@ -4,7 +4,7 @@
   "sources": {
     "medicamentos": {
       "file": "DADOS_ABERTOS_MEDICAMENTOS.csv",
-      "rows": 230007,
+      "rows": 230014,
       "columnCount": 11,
       "columns": [
         "TIPO_PRODUTO",
@@ -20,7 +20,7 @@
         "PRINCIPIO_ATIVO"
       ],
       "headerMode": "header",
-      "sha256": "10f7fbb8cdbb928eb60eb8910c510b9d462f1c686fccb2c53662f0176456a41f",
+      "sha256": "2502bde759a2786f17056b190bccd3b82f043124bf7351ced7fa482cb2d97861",
       "publicationDate": ""
     },
     "cmed_consumidor": {
@@ -193,7 +193,7 @@
     },
     "bula_produto": {
       "file": "TA_CONSULTA_BULA_PRODUTO.CSV",
-      "rows": 8861,
+      "rows": 8865,
       "columnCount": 12,
       "columns": [
         "ID_PRODUTO_BULARIO",
@@ -210,12 +210,12 @@
         "DATA_CARGA_ETL"
       ],
       "headerMode": "positional-12-named-internally",
-      "sha256": "e26739bfed1a6054e034014f9d8fd53f391c4792b4c368a77aa76699c39b35a7",
+      "sha256": "00bb46ebc103b74a06f93b8c4b74613d23d2b4d8e46821612e4939f2dbc04a74",
       "publicationDate": ""
     },
     "bula_documento": {
       "file": "TA_CONSULTA_BULA_DOCUMENTO.CSV",
-      "rows": 86781,
+      "rows": 86811,
       "columnCount": 10,
       "columns": [
         "NUMERO_PROCESSO",
@@ -230,7 +230,7 @@
         "DATA_CARGA_ETL"
       ],
       "headerMode": "positional-10-named-internally",
-      "sha256": "7f9b837613c8108a0a1a553076eaacb2f99b963c85519fdc3a201865d63e7e42",
+      "sha256": "0ee4a9ba041a92716d640c34554dd4fd7dbcb2185bb8c28fc2083f980491d213",
       "publicationDate": ""
     },
     "irregulares": {
@@ -263,7 +263,7 @@
         "DT_CARGA_ETL"
       ],
       "headerMode": "header",
-      "sha256": "1115754ba3f8c0ef6fd7f053e99a01fd26707c46e14bf7091dde0e59b53a62d9",
+      "sha256": "eb8d118675044a34273d77f795aa6854dda99c27c10b253a79b730b24f3e472c",
       "publicationDate": ""
     }
   },
@@ -297,32 +297,32 @@
       },
       "verifiedLinks": {
         "bula_produto.NUMERO_REGISTRO_PRODUTO -> medicamentos.NUMERO_REGISTRO_PRODUTO": {
-          "nonEmpty": 8860,
-          "matchingValues": 8858
+          "nonEmpty": 8864,
+          "matchingValues": 8862
         },
         "bula_produto.NUMERO_PROCESSO -> medicamentos.NUMERO_PROCESSO": {
-          "nonEmpty": 8861,
-          "matchingValues": 8858
+          "nonEmpty": 8865,
+          "matchingValues": 8862
         },
         "bula_documento.NUMERO_PROCESSO -> medicamentos.NUMERO_PROCESSO": {
-          "nonEmpty": 86781,
-          "matchingValues": 86717
+          "nonEmpty": 86811,
+          "matchingValues": 86747
         },
         "bula_produto.ID_DOCUMENTO_ATUAL -> bula_documento.ID_DOCUMENTO": {
-          "nonEmpty": 8861,
-          "matchingValues": 8861
+          "nonEmpty": 8865,
+          "matchingValues": 8865
         },
         "bula_produto.NUMERO_EXPEDIENTE_ATUAL -> bula_documento.NUMERO_EXPEDIENTE": {
-          "nonEmpty": 8861,
-          "matchingValues": 8861
+          "nonEmpty": 8865,
+          "matchingValues": 8865
         },
         "bula_produto.NUMERO_TRANSACAO_ATUAL -> bula_documento.NUMERO_TRANSACAO": {
-          "nonEmpty": 8861,
-          "matchingValues": 8861
+          "nonEmpty": 8865,
+          "matchingValues": 8865
         },
         "bula_produto.DATA_ULTIMA_ATUALIZACAO_BULARIO -> bula_documento.DATA_ATUALIZACAO_BULARIO": {
-          "nonEmpty": 8861,
-          "matchingValues": 8861
+          "nonEmpty": 8865,
+          "matchingValues": 8865
         }
       }
     },
