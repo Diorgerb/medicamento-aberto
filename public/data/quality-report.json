@@ -1,20 +1,20 @@
 {
   "pipelineVersion": "4.0.0",
   "metrics": {
-    "sourceMedicineRows": 230021,
-    "exactDuplicateMedicineRowsRemoved": 187217,
-    "productsWithMultipleSourceRows": 2400,
-    "productsWithSourceConflicts": 2400,
-    "products": 40404,
+    "sourceMedicineRows": 230025,
+    "exactDuplicateMedicineRowsRemoved": 187220,
+    "productsWithMultipleSourceRows": 2398,
+    "productsWithSourceConflicts": 2398,
+    "products": 40407,
     "productsWithRegistration": 32907,
-    "productsWithoutRegistration": 7497,
+    "productsWithoutRegistration": 7500,
     "productsWithMalformedRegistrationLength": 24,
     "productsWithoutCompany": 0,
-    "productsWithoutActiveIngredient": 10874,
+    "productsWithoutActiveIngredient": 10877,
     "productsWithLeaflet": 8864,
     "productsWithLeafletHistory": 15301,
     "productsWithCmed": 9080,
-    "productsWithInspectionOccurrence": 525,
+    "productsWithInspectionOccurrence": 526,
     "commercialPresentations13": 26633,
     "linkedCommercialPresentations13": 26633,
     "unlinkedCommercialPresentations13": 0,
@@ -64,8 +64,8 @@
           "matchingValues": 8864
         },
         "bula_documento.NUMERO_PROCESSO -> medicamentos.NUMERO_PROCESSO": {
-          "nonEmpty": 86838,
-          "matchingValues": 86774
+          "nonEmpty": 86860,
+          "matchingValues": 86796
         },
         "bula_produto.ID_DOCUMENTO_ATUAL -> bula_documento.ID_DOCUMENTO": {
           "nonEmpty": 8867,
@@ -87,10 +87,10 @@
     },
     "irregularities": {
       "registrationColumn": "REGISTRO",
-      "nonEmptyRegistrationRows": 14906,
-      "nineDigitRegistrationRows": 3625,
+      "nonEmptyRegistrationRows": 14958,
+      "nineDigitRegistrationRows": 3637,
       "ignoredOtherRegistrationLengths": {
-        "11": 11281
+        "11": 11321
       },
       "strategy": "Igualdade exata de 9 dígitos; valores de 11 dígitos não são truncados.",
       "note": "Ausência de ocorrência não é interpretada como comprovação de regularidade."
