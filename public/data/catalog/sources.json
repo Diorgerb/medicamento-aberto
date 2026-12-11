@@ -16,10 +16,10 @@
     "header_mode": "header",
     "detected": true,
     "fileName": "DADOS_ABERTOS_MEDICAMENTOS.csv",
-    "rows": 230193,
+    "rows": 230205,
     "columns": 11,
-    "bytes": 46194228,
-    "sha256": "46a6c795c66a1fa130503a3ca6746fda7108cd19c2688ccd82768c524ae2b385",
+    "bytes": 46196676,
+    "sha256": "0107d8f6ad37cd3a434da2550e017ac6c659196f6fd642a2efff88337b4423d6",
     "publicationDate": ""
   },
   {
@@ -88,10 +88,10 @@
     "header_mode": "positional-12-named-internally",
     "detected": true,
     "fileName": "TA_CONSULTA_BULA_PRODUTO.CSV",
-    "rows": 8868,
+    "rows": 8869,
     "columns": 12,
-    "bytes": 1672750,
-    "sha256": "81f79699d33e8b9aa53abcc9a5c327f05c749d10678e6a993457476d895edd8e",
+    "bytes": 1672927,
+    "sha256": "f90ce363664ef22c2a08bb8b7045bd321eaa875b49d9dc3d88fdcd838814cd06",
     "publicationDate": ""
   },
   {
@@ -111,10 +111,10 @@
     "header_mode": "positional-10-named-internally",
     "detected": true,
     "fileName": "TA_CONSULTA_BULA_DOCUMENTO.CSV",
-    "rows": 86897,
+    "rows": 86914,
     "columns": 10,
-    "bytes": 14562221,
-    "sha256": "eaa6ad61b864cc237b2b47b2a3de36efd22cc3d1093bbe681d451434b929a2ba",
+    "bytes": 14565084,
+    "sha256": "d1073e1f6b68ec9f4c798ae69b6ca71842f578dba373e0e5b73ba9c19b6e5680",
     "publicationDate": ""
   },
   {
@@ -134,10 +134,10 @@
     "header_mode": "header",
     "detected": true,
     "fileName": "TA_CONSULTA_PRODUTOS_IRREGULARES_RESULTADO.CSV",
-    "rows": 81746,
+    "rows": 81776,
     "columns": 23,
-    "bytes": 100139834,
-    "sha256": "872c7ecdf56d2bd9332c2f851bc40988079f1fdf07d44a46969b1f883a5575a3",
+    "bytes": 100155805,
+    "sha256": "fd74898c378489afd2ae64b04bbb7276840eece76ca028176d6447765e84abad",
     "publicationDate": ""
   }
 ]
