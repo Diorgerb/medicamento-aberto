@@ -1,16 +1,16 @@
 {
   "pipelineVersion": "4.0.0",
   "metrics": {
-    "sourceMedicineRows": 230205,
+    "sourceMedicineRows": 230208,
     "exactDuplicateMedicineRowsRemoved": 187376,
-    "productsWithMultipleSourceRows": 2399,
-    "productsWithSourceConflicts": 2399,
-    "products": 40430,
+    "productsWithMultipleSourceRows": 2400,
+    "productsWithSourceConflicts": 2400,
+    "products": 40432,
     "productsWithRegistration": 32929,
-    "productsWithoutRegistration": 7501,
+    "productsWithoutRegistration": 7503,
     "productsWithMalformedRegistrationLength": 24,
     "productsWithoutCompany": 0,
-    "productsWithoutActiveIngredient": 10877,
+    "productsWithoutActiveIngredient": 10879,
     "productsWithLeaflet": 8866,
     "productsWithLeafletHistory": 15303,
     "productsWithCmed": 9080,
@@ -64,8 +64,8 @@
           "matchingValues": 8866
         },
         "bula_documento.NUMERO_PROCESSO -> medicamentos.NUMERO_PROCESSO": {
-          "nonEmpty": 86914,
-          "matchingValues": 86850
+          "nonEmpty": 86932,
+          "matchingValues": 86868
         },
         "bula_produto.ID_DOCUMENTO_ATUAL -> bula_documento.ID_DOCUMENTO": {
           "nonEmpty": 8869,

@@ -4,7 +4,7 @@
   "sources": {
     "medicamentos": {
       "file": "DADOS_ABERTOS_MEDICAMENTOS.csv",
-      "rows": 230205,
+      "rows": 230208,
       "columnCount": 11,
       "columns": [
         "TIPO_PRODUTO",
@@ -20,7 +20,7 @@
         "PRINCIPIO_ATIVO"
       ],
       "headerMode": "header",
-      "sha256": "0107d8f6ad37cd3a434da2550e017ac6c659196f6fd642a2efff88337b4423d6",
+      "sha256": "276f84690c3605403a6390d3f3ed855d721ec64c5e0b078639b8326dbd6456e7",
       "publicationDate": ""
     },
     "cmed_consumidor": {
@@ -210,12 +210,12 @@
         "DATA_CARGA_ETL"
       ],
       "headerMode": "positional-12-named-internally",
-      "sha256": "f90ce363664ef22c2a08bb8b7045bd321eaa875b49d9dc3d88fdcd838814cd06",
+      "sha256": "b0d858328d397a09c4b3796ac9854d59d5b6c0660c0694b3f940743cc4115e28",
       "publicationDate": ""
     },
     "bula_documento": {
       "file": "TA_CONSULTA_BULA_DOCUMENTO.CSV",
-      "rows": 86914,
+      "rows": 86932,
       "columnCount": 10,
       "columns": [
         "NUMERO_PROCESSO",
@@ -230,7 +230,7 @@
         "DATA_CARGA_ETL"
       ],
       "headerMode": "positional-10-named-internally",
-      "sha256": "d1073e1f6b68ec9f4c798ae69b6ca71842f578dba373e0e5b73ba9c19b6e5680",
+      "sha256": "e5ee8da21f2a3a1a8020ef8980c4c60ce663f7a94b7f18078b943c0343ba2970",
       "publicationDate": ""
     },
     "irregulares": {
@@ -263,7 +263,7 @@
         "DT_CARGA_ETL"
       ],
       "headerMode": "header",
-      "sha256": "fd74898c378489afd2ae64b04bbb7276840eece76ca028176d6447765e84abad",
+      "sha256": "0e74e9de94d99c90647d9594e9fc07a6af951d470596113b804264586cc7521a",
       "publicationDate": ""
     }
   },
@@ -305,8 +305,8 @@
           "matchingValues": 8866
         },
         "bula_documento.NUMERO_PROCESSO -> medicamentos.NUMERO_PROCESSO": {
-          "nonEmpty": 86914,
-          "matchingValues": 86850
+          "nonEmpty": 86932,
+          "matchingValues": 86868
         },
         "bula_produto.ID_DOCUMENTO_ATUAL -> bula_documento.ID_DOCUMENTO": {
           "nonEmpty": 8869,
